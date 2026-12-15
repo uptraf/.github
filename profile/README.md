@@ -6,7 +6,7 @@ Website traffic that SimilarWeb counts. Pick a volume, countries, traffic source
 
 ## Open source
 
-| | |
+| Package | What it is |
 |---|---|
 | [`uptraf-mcp`](https://github.com/uptraf/uptraf/tree/main/mcp) | MCP server for Claude, Cursor, VS Code and other AI assistants: `npx -y uptraf-mcp` |
 | [`uptraf` on npm](https://www.npmjs.com/package/uptraf) | TypeScript / JavaScript client |
